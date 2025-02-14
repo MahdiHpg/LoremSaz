@@ -1,0 +1,81 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  outline: none;
+}
+
+body {
+  font-size: 20px;
+  color: aliceblue;
+  background-color: #302b47;
+}
+
+h1 {
+  width: 100%;
+  display: block;
+  text-align: center;
+  margin: 40px 0;
+}
+
+.container {
+  width: 100%;
+  height: auto;
+  display: grid;
+  grid-template-columns: 35% 50%;
+  justify-content: start;
+  align-items: start;
+  gap: 20px;
+}
+
+.inputLorem {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 10px;
+  padding: 30px;
+}
+
+.inputLorem input {
+  width: 100px;
+  padding: 7px;
+  border-radius: 4px;
+  background-color: transparent;
+  color: aliceblue;
+  font-size: 18px;
+}
+
+.inputLorem button {
+  background-color: blueviolet;
+  color: aliceblue;
+  border: none;
+  font-size: 18px;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: all 0.4s ease-in;
+  border-radius: 4px;
+}
+.inputLorem button:hover {
+  background-color: rgb(144, 57, 226);
+}
+
+.loremParagraphs {
+  width: 100%;
+  padding: 0 30px;
+  text-align: start;
+}
+
+p {
+  margin: 10px 0;
+  line-height: 1.5;
+}
+
+.scrollFixed {
+  height: 5px;
+  background-color: aqua;
+  position: fixed;
+  top: 0;
+}
